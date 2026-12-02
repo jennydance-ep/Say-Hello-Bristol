@@ -364,8 +364,8 @@ const PLACES = [
     "id": "the-coronation-tap",
     "name": "The Coronation Tap",
     "category": "Pubs",
-    "ipa": "ðə ˌkɒr.əˈneɪ.ʃən ˈtæp",
-    "teachingNote": "Four syllables in 'Coronation' - say kor-ə-NAY-shən, with the stress on the third syllable. This pub is known locally as 'The Cori (KO-ree) Tap'.",
+    "ipa": "ðə ˌkɒr.əˌneɪ.ʃən ˈtæp",
+    "teachingNote": "Four syllables in 'Coronation' - say kor-ə-nay-shən - but the main stress in this phrase is on the second word, 'TAP'. This pub is known locally as 'The Cori (KO-ree) Tap'.",
     "extraNote": "A Clifton institution and one of Bristol's most celebrated cider pubs - famous for its 'Exhibition' cider, which is considerably stronger than it tastes. Approach with caution!",
     "audio": "audio/the-coronation-tap.mp4"
   },
