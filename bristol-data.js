@@ -467,5 +467,50 @@ const PLACES = [
     "teachingNote": "'Quay' is pronounced like the object, 'key' - say: tem-pəl KEE.",
     "extraNote": "Modern business district close to Temple Meads station - home to many of Bristol's major employers.",
     "audio": "audio/temple-quay.mp4"
+  },
+  {
+    "id": "cheswick-village",
+    "name": "Cheswick Village",
+    "category": "Districts & Neighbourhoods",
+    "ipa": "ˌtʃez.ɪk ˈvɪl.ɪdʒ",
+    "teachingNote": "The 'w' in Cheswick is silent - say chez-ik VIL-ij. Both of the vowels in 'village' are the short /ɪ/ sound, even though the second syllable is spelled with an 'a'.",
+    "extraNote": "A newer neighbourhood on Bristol's northern edge, built from 2008 and close to UWE, Filton and Lockleaze.",
+    "audio": "audio/cheswick-village.mp4"
+  },
+  {
+    "id": "wessex-avenue",
+    "name": "Wessex Avenue",
+    "category": "Streets & Roads",
+    "ipa": "ˌwes.ɪks ˈæv.ə.njuː",
+    "teachingNote": "Stress is on Avenue - say wess-iks AV-ə-nyoo. 'Wessex' has two syllables and ends in /ks/.",
+    "extraNote": "A residential street of 1930s houses in Horfield, close to Gloucester Road and Horfield Common.",
+    "audio": "audio/wessex-avenue.mp4"
+  },
+  {
+    "id": "muller-road",
+    "name": "Muller Road",
+    "category": "Streets & Roads",
+    "ipa": "ˌmʊl.ə ˈrəʊd",
+    "teachingNote": "Make ROAD the strongest part of this phrase: mul-ə ROAD. The first vowel is the short /ʊ/ sound, like in 'put'.",
+    "extraNote": "Named after George Müller, who ran the Ashley Down orphanage nearby. It runs from Ashley Down towards Eastville.",
+    "audio": "audio/muller-road.mp4"
+  },
+  {
+    "id": "anchor-road",
+    "name": "Anchor Road",
+    "category": "Streets & Roads",
+    "ipa": "ˌæŋ.kə ˈrəʊd",
+    "teachingNote": "Stress is on Road - say ang-kə ROAD. The 'ch' in 'Anchor' is pronounced /k/, and the 'n' before it becomes /ŋ/, as in 'sing'.",
+    "extraNote": "Runs along the Harbourside past Millennium Square - home to We The Curious and Bristol Aquarium.",
+    "audio": "audio/anchor-road.mp4"
+  },
+  {
+    "id": "horfield",
+    "name": "Horfield",
+    "category": "Districts & Neighbourhoods",
+    "ipa": "ˈhɔː.fiːld",
+    "teachingNote": "Stress is on syllable 1 - say HAW-feeld, with a long /ɔː/ vowel and no 'r' sound. The second syllable has a long /iː/.",
+    "extraNote": "A north Bristol suburb that Gloucester Road runs through - home to Horfield Common, one of the city's highest points, and the Memorial Stadium. Horfield comes from the Old English words horu (meaning \"mud,\" or \"dirt,\") and feld (meaning \"open land\").",
+    "audio": "audio/horfield.mp4"
   }
 ];

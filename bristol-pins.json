@@ -340,5 +340,40 @@
     "lng": -2.579877376556397,
     "category": "Landmarks & Destinations",
     "outsideCity": false
+  },
+  {
+    "name": "Cheswick Village",
+    "lat": 51.4985,
+    "lng": -2.5600,
+    "category": "Districts & Neighbourhoods",
+    "outsideCity": false
+  },
+  {
+    "name": "Wessex Avenue",
+    "lat": 51.4913,
+    "lng": -2.5790,
+    "category": "Streets & Roads",
+    "outsideCity": false
+  },
+  {
+    "name": "Muller Road",
+    "lat": 51.4860,
+    "lng": -2.5800,
+    "category": "Streets & Roads",
+    "outsideCity": false
+  },
+  {
+    "name": "Anchor Road",
+    "lat": 51.4508,
+    "lng": -2.5995,
+    "category": "Streets & Roads",
+    "outsideCity": false
+  },
+  {
+    "name": "Horfield",
+    "lat": 51.4900,
+    "lng": -2.5805,
+    "category": "Districts & Neighbourhoods",
+    "outsideCity": false
   }
 ]

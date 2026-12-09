@@ -45,13 +45,13 @@ const TRIAL_MS          = TRIAL_DAYS * DAY_MS;
 const TRIAL_KEY         = 'shb_trial_start';
 const TRIAL_EXPIRED_KEY = 'shb_trial_expired_sent';
 
-const TRIAL_TEASER_MSG       = "✨ You're in your free trial — all 50 places are open. After it ends, 8 stay free, or £3.99 unlocks all 50 for 30 days.";
-const EXPIRED_TEASER_MSG     = '🔒 Your free trial has ended. 8 central places stay free — £3.99 unlocks all 50 for 30 days.';
+const TRIAL_TEASER_MSG       = "✨ You're in your free trial — all 55+ places are open. After it ends, 8 stay free, or £3.99 unlocks all 55+ for 30 days.";
+const EXPIRED_TEASER_MSG     = '🔒 Your free trial has ended. 8 central places stay free — £3.99 unlocks all 55+ for 30 days.';
 const DEFAULT_SUBSCRIBE_NOTE = "Full 3-day free trial, then 8 free central places, or pay £3.99 for 30 days' full access.";
-const EXPIRED_SUBSCRIBE_NOTE = 'Your free trial has ended — 8 central places stay free. Pay £3.99 to unlock all 50 for 30 days.';
+const EXPIRED_SUBSCRIBE_NOTE = 'Your free trial has ended — 8 central places stay free. Pay £3.99 to unlock all 55+ for 30 days.';
 
 const INDEX_PAY_BTN_TRIAL_LABEL   = 'Keep full access: £3.99';
-const INDEX_PAY_BTN_EXPIRED_LABEL = 'Unlock all 50 places: £3.99';
+const INDEX_PAY_BTN_EXPIRED_LABEL = 'Unlock all 55+ places: £3.99';
 
 const FREE_PINS = new Set([
   'Clifton',
@@ -1250,6 +1250,93 @@ const IPA_PILLS_DATA = {
       { text: 'ˈ', deco: true },
       { text: 'k', file: 'audio/phonemes/phon_k.mp3' },
       { text: 'iː', file: 'audio/phonemes/phon_ee.mp3' },
+    ]},
+  ],
+  'cheswick-village': [
+    { segments: [
+      { text: 'ˌ', deco: true },
+      { text: 'tʃ', file: 'audio/phonemes/phon_ch.mp4' },
+      { text: 'e', file: 'audio/phonemes/phon_e.mp4' },
+      { text: 'z', file: 'audio/phonemes/phon_z.mp3' },
+      { text: '.', deco: true },
+      { text: 'ɪ', file: 'audio/phonemes/phon_i.mp3' },
+      { text: 'k', file: 'audio/phonemes/phon_k.mp3' },
+    ]},
+    { segments: [
+      { text: 'ˈ', deco: true },
+      { text: 'v', file: 'audio/phonemes/phon_v.mp3' },
+      { text: 'ɪ', file: 'audio/phonemes/phon_i.mp3' },
+      { text: 'l', file: 'audio/phonemes/phon_l.mp3' },
+      { text: '.', deco: true },
+      { text: 'ɪ', file: 'audio/phonemes/phon_i.mp3' },
+      { text: 'dʒ', file: 'audio/phonemes/phon_j.mp3' },
+    ]},
+  ],
+  'wessex-avenue': [
+    { segments: [
+      { text: 'ˌ', deco: true },
+      { text: 'w', file: 'audio/phonemes/phon_w.mp3' },
+      { text: 'e', file: 'audio/phonemes/phon_e.mp4' },
+      { text: 's', file: 'audio/phonemes/phon_s.mp3' },
+      { text: '.', deco: true },
+      { text: 'ɪ', file: 'audio/phonemes/phon_i.mp3' },
+      { text: 'k', file: 'audio/phonemes/phon_k.mp3' },
+      { text: 's', file: 'audio/phonemes/phon_s.mp3' },
+    ]},
+    { segments: [
+      { text: 'ˈ', deco: true },
+      { text: 'æ', file: 'audio/phonemes/phon_a_short.mp3' },
+      { text: 'v', file: 'audio/phonemes/phon_v.mp3' },
+      { text: '.', deco: true },
+      { text: 'ə', file: 'audio/phonemes/phon_schwa.mp3' },
+      { text: '.', deco: true },
+      { text: 'n', file: 'audio/phonemes/phon_n.mp3' },
+      { text: 'j', file: 'audio/phonemes/phon_y.mp3' },
+      { text: 'uː', file: 'audio/phonemes/phon_u_long.mp3' },
+    ]},
+  ],
+  'muller-road': [
+    { segments: [
+      { text: 'ˌ', deco: true },
+      { text: 'm', file: 'audio/phonemes/phon_m.mp4' },
+      { text: 'ʊ', file: 'audio/phonemes/phon_u_short.mp3' },
+      { text: 'l', file: 'audio/phonemes/phon_l.mp3' },
+      { text: '.', deco: true },
+      { text: 'ə', file: 'audio/phonemes/phon_schwa.mp3' },
+    ]},
+    { segments: [
+      { text: 'ˈ', deco: true },
+      { text: 'r', file: 'audio/phonemes/phon_r.mp3' },
+      { text: 'əʊ', file: 'audio/phonemes/phon_oh.mp3' },
+      { text: 'd', file: 'audio/phonemes/phon_d.mp4' },
+    ]},
+  ],
+  'anchor-road': [
+    { segments: [
+      { text: 'ˌ', deco: true },
+      { text: 'æ', file: 'audio/phonemes/phon_a_short.mp3' },
+      { text: 'ŋ', file: 'audio/phonemes/phon_ng.mp3' },
+      { text: '.', deco: true },
+      { text: 'k', file: 'audio/phonemes/phon_k.mp3' },
+      { text: 'ə', file: 'audio/phonemes/phon_schwa.mp3' },
+    ]},
+    { segments: [
+      { text: 'ˈ', deco: true },
+      { text: 'r', file: 'audio/phonemes/phon_r.mp3' },
+      { text: 'əʊ', file: 'audio/phonemes/phon_oh.mp3' },
+      { text: 'd', file: 'audio/phonemes/phon_d.mp4' },
+    ]},
+  ],
+  'horfield': [
+    { segments: [
+      { text: 'ˈ', deco: true },
+      { text: 'h', file: 'audio/phonemes/phon_h.mp3' },
+      { text: 'ɔː', file: 'audio/phonemes/phon_or.mp4' },
+      { text: '.', deco: true },
+      { text: 'f', file: 'audio/phonemes/phon_f.mp3' },
+      { text: 'iː', file: 'audio/phonemes/phon_ee.mp3' },
+      { text: 'l', file: 'audio/phonemes/phon_l.mp3' },
+      { text: 'd', file: 'audio/phonemes/phon_d.mp4' },
     ]},
   ],
 };
