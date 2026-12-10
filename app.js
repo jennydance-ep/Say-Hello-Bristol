@@ -53,6 +53,10 @@ const EXPIRED_SUBSCRIBE_NOTE = 'Your free trial has ended — 8 central places s
 const INDEX_PAY_BTN_TRIAL_LABEL   = 'Keep full access: £3.99';
 const INDEX_PAY_BTN_EXPIRED_LABEL = 'Unlock all 55+ places: £3.99';
 
+// Pause (in milliseconds) between each phoneme sound when a pill plays.
+// Increase for a slower, more spaced-out sequence; decrease for faster.
+const PHONEME_GAP_MS = 130;
+
 const FREE_PINS = new Set([
   'Clifton',
   'Gloucester Road',
@@ -212,6 +216,7 @@ function resetAudio() {
 }
 
 function stopPhonemes() {
+  phonemeSeqId++;
   if (phonemeAudio) {
     phonemeAudio.pause();
     phonemeAudio.onended = null;
@@ -1472,7 +1477,7 @@ function playPill(segEls, pillEl) {
 
     function advance() {
       el.classList.remove('active');
-      setTimeout(() => playSegment(index + 1), 0);
+      setTimeout(() => { if (seqId === phonemeSeqId) playSegment(index + 1); }, PHONEME_GAP_MS);
     }
 
     tryExtension(base, [realExt, otherExt], 0, advance);
