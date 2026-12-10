@@ -15,6 +15,7 @@ const btnRecord     = document.getElementById('btn-record');
 const btnStopRec    = document.getElementById('btn-stop-rec');
 const btnPlayback   = document.getElementById('btn-playback');
 const btnRerecord   = document.getElementById('btn-rerecord');
+const speedBtns     = document.querySelectorAll('.speed-btn');
 const btnFindOnMap    = document.getElementById('btn-find-on-map');
 const cardMapRow      = document.getElementById('card-map-row');
 const cardLockedBody  = document.getElementById('card-locked-body');
@@ -23,6 +24,7 @@ const cardLockedFreeList = document.getElementById('card-locked-free-list');
 let activeMarker     = null;
 let suppressMapClick = false;   // prevents map click from closing a card we just opened
 let modelAudio       = null;
+let playbackSpeed    = 1;       // Listen recording speed; kept for this visit only (resets to 1 on page load)
 let phonemeAudio     = null;
 let phonemeSeqId     = 0;
 let recorder         = null;
@@ -1723,13 +1725,37 @@ btnListen.addEventListener('click', () => {
   const src = btnListen.dataset.src;
   if (!src) return;
   modelAudio = new Audio(src);
+  applyPlaybackSpeed(modelAudio);
   modelAudio.play().catch(() => {});
   btnListen.classList.add('active');
   btnListen.textContent = '■ Playing…';
   modelAudio.onended = stopModel;
   if (typeof gtag === 'function') {
-    gtag('event', 'audio_play', { pin_name: currentCardName });
+    gtag('event', 'audio_play', { pin_name: currentCardName, playback_speed: playbackSpeed });
   }
+});
+
+// ── Playback speed (Listen recording only — not phoneme pills or My recording) ──
+
+function applyPlaybackSpeed(audio) {
+  audio.preservesPitch       = true;
+  audio.webkitPreservesPitch = true;
+  audio.mozPreservesPitch    = true;
+  audio.defaultPlaybackRate  = playbackSpeed;
+  audio.playbackRate         = playbackSpeed;
+}
+
+speedBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const speed = parseFloat(btn.dataset.speed);
+    playbackSpeed = speed;
+    speedBtns.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+    // Apply immediately to a recording that's already playing, without restarting it
+    if (modelAudio) applyPlaybackSpeed(modelAudio);
+    if (typeof gtag === 'function') {
+      gtag('event', 'playback_speed_change', { playback_speed: speed, pin_name: currentCardName });
+    }
+  });
 });
 
 btnRecord.addEventListener('click', async () => {

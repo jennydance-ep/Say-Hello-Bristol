@@ -242,6 +242,11 @@
     <div id="card-audio" style="display:none">
       <div class="audio-row">
         <button class="audio-btn" id="btn-listen">▶ Listen</button>
+        <div class="speed-group" id="speed-group" role="group" aria-label="Playback speed">
+          <button type="button" class="speed-btn" data-speed="0.5" title="Half speed" aria-pressed="false">0.5×</button>
+          <button type="button" class="speed-btn" data-speed="0.75" title="Slower (25% slower)" aria-pressed="false">0.75×</button>
+          <button type="button" class="speed-btn" data-speed="1" title="Normal speed" aria-pressed="true">1×</button>
+        </div>
       </div>
       <div class="audio-row">
         <button class="audio-btn" id="btn-record">● Record</button>
